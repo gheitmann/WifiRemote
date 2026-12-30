@@ -53,14 +53,14 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Common.GUIPlugins">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Common.GUIPlugins.dll</HintPath>
+      <HintPath>..\..\Libs\Common.GUIPlugins.dll</HintPath>
     </Reference>
     <Reference Include="Common.Utils">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
+      <HintPath>..\..\Libs\Common.Utils.dll</HintPath>
     </Reference>
     <Reference Include="Core">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath>
+      <HintPath>..\..\Libs\Core.dll</HintPath>
     </Reference>
     <Reference Include="Cornerstone">
       <HintPath>..\..\Libs\Cornerstone.dll</HintPath>
@@ -70,10 +70,10 @@
     </Reference>
     <Reference Include="Databases">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Databases.dll</HintPath>
+      <HintPath>..\..\Libs\Databases.dll</HintPath>
     </Reference>
     <Reference Include="Dialogs">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath>
+      <HintPath>..\..\Libs\Dialogs.dll</HintPath>
     </Reference>
     <Reference Include="Gentle.Common">
       <SpecificVersion>False</SpecificVersion>
@@ -87,7 +87,7 @@
       <HintPath>..\..\Libs\GUIHome.dll</HintPath>
     </Reference>
     <Reference Include="GUIVideos">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\GUIVideos.dll</HintPath>
+      <HintPath>..\..\Libs\GUIVideos.dll</HintPath>
     </Reference>
     <Reference Include="MovingPictures">
       <HintPath>..\..\Libs\MovingPictures.dll</HintPath>
@@ -124,7 +124,7 @@
     </Reference>
     <Reference Include="TvControl">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\TvControl.dll</HintPath>
+      <HintPath>..\..\Libs\TvControl.dll</HintPath>
     </Reference>
     <Reference Include="TVDatabase">
       <SpecificVersion>False</SpecificVersion>
@@ -136,7 +136,7 @@
     </Reference>
     <Reference Include="Utils">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath>
+      <HintPath>..\..\Libs\Utils.dll</HintPath>
     </Reference>
     <Reference Include="ZeroconfService">
       <HintPath>..\..\Libs\ZeroconfService.dll</HintPath>

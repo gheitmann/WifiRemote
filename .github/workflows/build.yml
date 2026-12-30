@@ -4,7 +4,7 @@ on:
   push:
     # On Push to Master branch
     branches:
-      - main
+      - develop
     # Ignore all Tags / Release
     tags-ignore:
       - '**'
